@@ -7,7 +7,7 @@ I also write. Inference.Engineering is where I dig into LLM serving and GPU cost
 On the side I try things to learn how they work:
 
 - [tinyopt](https://github.com/lorebrada/tinyopt): a small SSA optimizer in Rust, checked against an interpreter on random programs.
-- [jclass](https://github.com/lorebrada/jclass): a Java class file disassembler, tested against javap on every class in the JDK's java.base.
+- [jclass](https://github.com/lorebrada/jclass): a Java class file disassembler, tested on every class in the JDK's java.base and against javap.
 - [infermath](https://github.com/lorebrada/infermath): back-of-the-envelope math for serving LLMs: roofline bounds, KV-cache sizing, cost per token.
 - [compiler-papers](https://github.com/lorebrada/compiler-papers): a reading list of compiler papers with a note on each, every link checked against Crossref and arXiv.
 
