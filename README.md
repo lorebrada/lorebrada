@@ -4,6 +4,8 @@ Most of my time goes into [CortexFlow](https://github.com/CortexFlow), which I s
 
 I also write. Inference.Engineering is where I dig into LLM serving and GPU costs. [The Software Frontier](https://thesoftwarefrontier.com) is a newsletter on GPUs, CUDA and systems that Lorenzo and I write together.
 
+With Lorenzo I've also written a few papers on the theory of serving LLMs. They're in [research](https://github.com/lorebrada/research), and nobody has refereed them yet.
+
 On the side I try things to learn how they work:
 
 - [tinyopt](https://github.com/lorebrada/tinyopt): a small SSA optimizer in Rust, checked against an interpreter on random programs.
